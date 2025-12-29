@@ -1,0 +1,25 @@
+{
+  "name": "pollofthemonth",
+  "version": "1.0.0",
+  "description": "Monthly poll platform with microservices architecture",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd services/poll-api && npm install && cd ../admin-api && npm install && cd ../frontend && npm install",
+    "dev": "docker-compose up",
+    "dev:build": "docker-compose up --build",
+    "dev:down": "docker-compose down",
+    "dev:clean": "docker-compose down -v"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pollofthemonth.git"
+  },
+  "keywords": [
+    "poll",
+    "microservices",
+    "aws",
+    "ecs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
